@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Loja de Perfumes</title>
+
+<style>
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f6f9;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #000, #333);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* BUSCA */
+.search-box {
+  padding: 15px;
+  text-align: center;
+}
+
+.search-box input {
+  width: 80%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+/* GRID */
+.container {
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.title {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.price {
+  color: #27ae60;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* ALERTA */
+.alert {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* BOTÃO */
+.btn {
+  margin-top: 10px;
+  display: block;
+  text-align: center;
+  background: #25D366;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  Minha Loja de Perfumes
+</header>
+
+<div class="search-box">
+  <input type="text" id="search" placeholder="Buscar produto..." onkeyup="searchProduct()">
+</div>
+
+<div class="container">
+  <div class="grid" id="products">
+
+    <!-- PRODUTO -->
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <div class="title">Lattafa Ajayeb Dubai 100ml</div>
+      <div class="price">R$ 151,04</div>
+      <div class="alert">⚠️ Alta demanda, consulte disponibilidade</div>
+      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Lattafa%20Ajayeb%20Dubai">Comprar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <div class="title">Club de Nuit Intense Man</div>
+      <div class="price">R$ 286,89</div>
+      <div class="alert">⚠️ Alta demanda, consulte disponibilidade</div>
+      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Club%20de%20Nuit">Comprar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <div class="title">Gabriela Sabatini 60ml</div>
+      <div class="price">R$ 59,88</div>
+      <div class="alert">⚠️ Pode esgotar rápido</div>
+      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Gabriela%20Sabatini">Comprar</a>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200">
+      <div class="title">Mercedes-Benz Ultimate</div>
+      <div class="price">R$ 284,04</div>
+      <div class="alert">⚠️ Alta demanda</div>
+      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Mercedes%20Ultimate">Comprar</a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function searchProduct() {
+  let input = document.getElementById("search").value.toLowerCase();
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    let title = card.querySelector(".title").innerText.toLowerCase();
+
+    if (title.includes(input)) {
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+</script>
+
+</body>
+</html>
