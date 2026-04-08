@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<title>Loja de Perfumes</title>
+<title>Loja Perfumes</title>
 
 <style>
 body {
@@ -11,15 +11,14 @@ body {
   background: #f4f6f9;
 }
 
-/* HEADER */
 header {
-  background: linear-gradient(90deg, #000, #333);
+  background: linear-gradient(90deg, #000, #444);
   color: white;
-  padding: 15px;
+  padding: 20px;
   text-align: center;
+  font-size: 22px;
 }
 
-/* BUSCA */
 .search-box {
   padding: 15px;
   text-align: center;
@@ -27,33 +26,26 @@ header {
 
 .search-box input {
   width: 80%;
-  padding: 10px;
+  padding: 12px;
   border-radius: 20px;
   border: 1px solid #ccc;
 }
 
-/* GRID */
 .container {
   padding: 20px;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 20px;
 }
 
-/* CARD */
 .card {
   background: white;
   padding: 15px;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  transition: 0.2s;
-}
-
-.card:hover {
-  transform: scale(1.03);
 }
 
 .card img {
@@ -69,20 +61,16 @@ header {
 .price {
   color: #27ae60;
   font-weight: bold;
-  font-size: 18px;
 }
 
-/* ALERTA */
 .alert {
   color: red;
   font-size: 12px;
-  margin-top: 5px;
 }
 
-/* BOTÃO */
 .btn {
-  margin-top: 10px;
   display: block;
+  margin-top: 10px;
   text-align: center;
   background: #25D366;
   color: white;
@@ -95,51 +83,106 @@ header {
 
 <body>
 
-<header>
-  Minha Loja de Perfumes
-</header>
+<header>🔥 Loja Perfumes 🔥</header>
 
 <div class="search-box">
-  <input type="text" id="search" placeholder="Buscar produto..." onkeyup="searchProduct()">
+  <input type="text" id="search" placeholder="Buscar perfume..." onkeyup="searchProduct()">
 </div>
 
 <div class="container">
-  <div class="grid" id="products">
+<div class="grid">
 
-    <!-- PRODUTO -->
-    <div class="card">
-      <img src="https://via.placeholder.com/200">
-      <div class="title">Lattafa Ajayeb Dubai 100ml</div>
-      <div class="price">R$ 151,04</div>
-      <div class="alert">⚠️ Alta demanda, consulte disponibilidade</div>
-      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Lattafa%20Ajayeb%20Dubai">Comprar</a>
-    </div>
+<!-- PRODUTOS COM IMAGEM REAL -->
 
-    <div class="card">
-      <img src="https://via.placeholder.com/200">
-      <div class="title">Club de Nuit Intense Man</div>
-      <div class="price">R$ 286,89</div>
-      <div class="alert">⚠️ Alta demanda, consulte disponibilidade</div>
-      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Club%20de%20Nuit">Comprar</a>
-    </div>
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61qQ8QkVx-L._AC_SL1500_.jpg">
+<div class="title">Nautica Voyage 100ml</div>
+<div class="price">R$ 109,24</div>
+<div class="alert">🔥 Muito vendido</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Nautica%20Voyage">Comprar</a>
+</div>
 
-    <div class="card">
-      <img src="https://via.placeholder.com/200">
-      <div class="title">Gabriela Sabatini 60ml</div>
-      <div class="price">R$ 59,88</div>
-      <div class="alert">⚠️ Pode esgotar rápido</div>
-      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Gabriela%20Sabatini">Comprar</a>
-    </div>
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71bVZ6k8EJL._AC_SL1500_.jpg">
+<div class="title">Club de Nuit Intense Man</div>
+<div class="price">R$ 286,89</div>
+<div class="alert">🔥 Top vendas</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Club%20de%20Nuit">Comprar</a>
+</div>
 
-    <div class="card">
-      <img src="https://via.placeholder.com/200">
-      <div class="title">Mercedes-Benz Ultimate</div>
-      <div class="price">R$ 284,04</div>
-      <div class="alert">⚠️ Alta demanda</div>
-      <a class="btn" href="https://wa.me/5599999999999?text=Quero%20Mercedes%20Ultimate">Comprar</a>
-    </div>
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71p0Uy9ZcVL._AC_SL1500_.jpg">
+<div class="title">Mercedes-Benz Ultimate</div>
+<div class="price">R$ 284,04</div>
+<div class="alert">⚠️ Estoque limitado</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Mercedes%20Ultimate">Comprar</a>
+</div>
 
-  </div>
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61Z6x9sS3oL._AC_SL1500_.jpg">
+<div class="title">Gabriela Sabatini 60ml</div>
+<div class="price">R$ 59,88</div>
+<div class="alert">🔥 Promoção</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Gabriela%20Sabatini">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61y9WbVY4kL._AC_SL1500_.jpg">
+<div class="title">Katy Perry Purr</div>
+<div class="price">R$ 229,89</div>
+<div class="alert">⚠️ Estoque baixo</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Purr">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61oR0vJ4yZL._AC_SL1500_.jpg">
+<div class="title">Lattafa Fakhar Gold</div>
+<div class="price">R$ 195,69</div>
+<div class="alert">🔥 Muito vendido</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Fakhar%20Gold">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61w5WQnZ6-L._AC_SL1500_.jpg">
+<div class="title">Ajayeb Dubai Lattafa</div>
+<div class="price">R$ 151,04</div>
+<div class="alert">⚠️ Alta demanda</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Ajayeb">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71mFzT0F6-L._AC_SL1500_.jpg">
+<div class="title">Blue Seduction Antonio Banderas</div>
+<div class="price">R$ 129,19</div>
+<div class="alert">🔥 Popular</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Blue%20Seduction">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61nLx7hR6EL._AC_SL1500_.jpg">
+<div class="title">Her Secret Antonio Banderas</div>
+<div class="price">R$ 125,39</div>
+<div class="alert">⚠️ Alta demanda</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Her%20Secret">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61X8kQF6ZFL._AC_SL1500_.jpg">
+<div class="title">Power of Seduction</div>
+<div class="price">R$ 148,19</div>
+<div class="alert">🔥 Top vendas</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Power%20of%20Seduction">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/71R9xJ4KXLL._AC_SL1500_.jpg">
+<div class="title">Club de Nuit Woman</div>
+<div class="price">R$ 277,39</div>
+<div class="alert">⚠️ Estoque baixo</div>
+<a class="btn" href="https://wa.me/5547991962128?text=Quero%20Club%20Woman">Comprar</a>
+</div>
+
+</div>
 </div>
 
 <script>
